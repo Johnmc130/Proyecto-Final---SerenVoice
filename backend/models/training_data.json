@@ -1,0 +1,926 @@
+[
+  {
+    "id_audio": 571,
+    "features": {
+      "pitch_mean": 194.0,
+      "pitch_variation": 87.58,
+      "energy": 0.0385,
+      "voice_quality": 0.1206
+    },
+    "emotions": [
+      {
+        "name": "Enojo",
+        "value": 96.4,
+        "color": "#FF6347"
+      },
+      {
+        "name": "Tristeza",
+        "value": 2.3,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Neutral",
+        "value": 1.1,
+        "color": "#808080"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 0.1,
+        "color": "#FF69B4"
+      },
+      {
+        "name": "Miedo",
+        "value": 0.0,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Felicidad",
+        "value": 0.0,
+        "color": "#FFD700"
+      }
+    ],
+    "duration": 11.0,
+    "timestamp": "2026-01-04T17:23:21.453903"
+  },
+  {
+    "id_audio": 572,
+    "features": {
+      "pitch_mean": 198.93,
+      "pitch_variation": 25.83,
+      "energy": 0.0001,
+      "voice_quality": 0.0417
+    },
+    "emotions": [
+      {
+        "name": "Tristeza",
+        "value": 55.2,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Miedo",
+        "value": 38.3,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Enojo",
+        "value": 3.8,
+        "color": "#FF6347"
+      },
+      {
+        "name": "Neutral",
+        "value": 1.3,
+        "color": "#808080"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 1.3,
+        "color": "#FF69B4"
+      },
+      {
+        "name": "Felicidad",
+        "value": 0.0,
+        "color": "#FFD700"
+      }
+    ],
+    "duration": 0.0,
+    "timestamp": "2026-01-04T21:32:36.778132"
+  },
+  {
+    "id_audio": 573,
+    "features": {
+      "pitch_mean": 193.84,
+      "pitch_variation": 25.54,
+      "energy": 0.0005,
+      "voice_quality": 0.1735
+    },
+    "emotions": [
+      {
+        "name": "Sorpresa",
+        "value": 82.7,
+        "color": "#FF69B4"
+      },
+      {
+        "name": "Enojo",
+        "value": 8.7,
+        "color": "#FF6347"
+      },
+      {
+        "name": "Tristeza",
+        "value": 6.3,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Miedo",
+        "value": 2.2,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Felicidad",
+        "value": 0.1,
+        "color": "#FFD700"
+      },
+      {
+        "name": "Neutral",
+        "value": 0.0,
+        "color": "#808080"
+      }
+    ],
+    "duration": 0.0,
+    "timestamp": "2026-01-04T21:55:29.004999"
+  },
+  {
+    "id_audio": 574,
+    "features": {
+      "pitch_mean": 197.5,
+      "pitch_variation": 14.51,
+      "energy": 0.0,
+      "voice_quality": 0.0383
+    },
+    "emotions": [
+      {
+        "name": "Miedo",
+        "value": 57.1,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 27.9,
+        "color": "#FF69B4"
+      },
+      {
+        "name": "Tristeza",
+        "value": 13.6,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Enojo",
+        "value": 0.9,
+        "color": "#FF6347"
+      },
+      {
+        "name": "Neutral",
+        "value": 0.6,
+        "color": "#808080"
+      },
+      {
+        "name": "Felicidad",
+        "value": 0.0,
+        "color": "#FFD700"
+      }
+    ],
+    "duration": 0.0,
+    "timestamp": "2026-01-04T22:05:14.993572"
+  },
+  {
+    "id_audio": null,
+    "features": {
+      "pitch_mean": 218.79,
+      "pitch_variation": 45.0,
+      "energy": 0.031,
+      "voice_quality": 0.0651
+    },
+    "emotions": [
+      {
+        "name": "Miedo",
+        "value": 62.0,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Felicidad",
+        "value": 28.8,
+        "color": "#FFD700"
+      },
+      {
+        "name": "Tristeza",
+        "value": 5.5,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Neutral",
+        "value": 3.6,
+        "color": "#808080"
+      },
+      {
+        "name": "Enojo",
+        "value": 0.1,
+        "color": "#FF6347"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 0.1,
+        "color": "#FF69B4"
+      }
+    ],
+    "duration": 0.0,
+    "timestamp": "2026-01-08T09:14:43.241764"
+  },
+  {
+    "id_audio": 42,
+    "features": {
+      "pitch_mean": 204.84,
+      "pitch_variation": 59.32,
+      "energy": 0.0216,
+      "voice_quality": 0.0857
+    },
+    "emotions": [
+      {
+        "name": "Miedo",
+        "value": 57.6,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Neutral",
+        "value": 24.8,
+        "color": "#808080"
+      },
+      {
+        "name": "Felicidad",
+        "value": 16.3,
+        "color": "#FFD700"
+      },
+      {
+        "name": "Tristeza",
+        "value": 1.1,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Enojo",
+        "value": 0.1,
+        "color": "#FF6347"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 0.0,
+        "color": "#FF69B4"
+      }
+    ],
+    "duration": 6.067,
+    "timestamp": "2026-01-08T09:19:14.357100"
+  },
+  {
+    "id_audio": 43,
+    "features": {
+      "pitch_mean": 225.5,
+      "pitch_variation": 61.24,
+      "energy": 0.0514,
+      "voice_quality": 0.075
+    },
+    "emotions": [
+      {
+        "name": "Miedo",
+        "value": 75.7,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Felicidad",
+        "value": 17.1,
+        "color": "#FFD700"
+      },
+      {
+        "name": "Tristeza",
+        "value": 5.4,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Neutral",
+        "value": 1.6,
+        "color": "#808080"
+      },
+      {
+        "name": "Enojo",
+        "value": 0.1,
+        "color": "#FF6347"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 0.0,
+        "color": "#FF69B4"
+      }
+    ],
+    "duration": 7.068,
+    "timestamp": "2026-01-08T09:19:37.313097"
+  },
+  {
+    "id_audio": 44,
+    "features": {
+      "pitch_mean": 234.03,
+      "pitch_variation": 63.83,
+      "energy": 0.0712,
+      "voice_quality": 0.0642
+    },
+    "emotions": [
+      {
+        "name": "Miedo",
+        "value": 46.9,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Felicidad",
+        "value": 39.2,
+        "color": "#FFD700"
+      },
+      {
+        "name": "Neutral",
+        "value": 13.0,
+        "color": "#808080"
+      },
+      {
+        "name": "Tristeza",
+        "value": 0.8,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Enojo",
+        "value": 0.1,
+        "color": "#FF6347"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 0.0,
+        "color": "#FF69B4"
+      }
+    ],
+    "duration": 6.623,
+    "timestamp": "2026-01-08T09:20:05.755268"
+  },
+  {
+    "id_audio": 45,
+    "features": {
+      "pitch_mean": 243.28,
+      "pitch_variation": 60.89,
+      "energy": 0.0841,
+      "voice_quality": 0.0729
+    },
+    "emotions": [
+      {
+        "name": "Felicidad",
+        "value": 89.1,
+        "color": "#FFD700"
+      },
+      {
+        "name": "Tristeza",
+        "value": 5.0,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Neutral",
+        "value": 4.9,
+        "color": "#808080"
+      },
+      {
+        "name": "Miedo",
+        "value": 0.8,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 0.1,
+        "color": "#FF69B4"
+      },
+      {
+        "name": "Enojo",
+        "value": 0.0,
+        "color": "#FF6347"
+      }
+    ],
+    "duration": 5.453,
+    "timestamp": "2026-01-08T09:20:23.215683"
+  },
+  {
+    "id_audio": 46,
+    "features": {
+      "pitch_mean": 213.28,
+      "pitch_variation": 69.08,
+      "energy": 0.0544,
+      "voice_quality": 0.0549
+    },
+    "emotions": [
+      {
+        "name": "Miedo",
+        "value": 85.2,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Felicidad",
+        "value": 7.6,
+        "color": "#FFD700"
+      },
+      {
+        "name": "Neutral",
+        "value": 5.6,
+        "color": "#808080"
+      },
+      {
+        "name": "Tristeza",
+        "value": 1.5,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 0.1,
+        "color": "#FF69B4"
+      },
+      {
+        "name": "Enojo",
+        "value": 0.0,
+        "color": "#FF6347"
+      }
+    ],
+    "duration": 6.457,
+    "timestamp": "2026-01-08T09:21:10.389157"
+  },
+  {
+    "id_audio": 47,
+    "features": {
+      "pitch_mean": 242.79,
+      "pitch_variation": 72.79,
+      "energy": 0.1147,
+      "voice_quality": 0.0473
+    },
+    "emotions": [
+      {
+        "name": "Felicidad",
+        "value": 56.0,
+        "color": "#FFD700"
+      },
+      {
+        "name": "Miedo",
+        "value": 39.1,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Tristeza",
+        "value": 3.0,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Neutral",
+        "value": 1.7,
+        "color": "#808080"
+      },
+      {
+        "name": "Enojo",
+        "value": 0.2,
+        "color": "#FF6347"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 0.0,
+        "color": "#FF69B4"
+      }
+    ],
+    "duration": 7.08,
+    "timestamp": "2026-01-08T09:21:58.586794"
+  },
+  {
+    "id_audio": 48,
+    "features": {
+      "pitch_mean": 234.87,
+      "pitch_variation": 47.78,
+      "energy": 0.0474,
+      "voice_quality": 0.0597
+    },
+    "emotions": [
+      {
+        "name": "Felicidad",
+        "value": 52.0,
+        "color": "#FFD700"
+      },
+      {
+        "name": "Neutral",
+        "value": 33.8,
+        "color": "#808080"
+      },
+      {
+        "name": "Miedo",
+        "value": 7.9,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Tristeza",
+        "value": 6.2,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Enojo",
+        "value": 0.0,
+        "color": "#FF6347"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 0.0,
+        "color": "#FF69B4"
+      }
+    ],
+    "duration": 9.801,
+    "timestamp": "2026-01-08T09:22:32.361271"
+  },
+  {
+    "id_audio": 49,
+    "features": {
+      "pitch_mean": 188.95,
+      "pitch_variation": 91.27,
+      "energy": 0.1139,
+      "voice_quality": 0.0947
+    },
+    "emotions": [
+      {
+        "name": "Felicidad",
+        "value": 76.3,
+        "color": "#FFD700"
+      },
+      {
+        "name": "Enojo",
+        "value": 11.3,
+        "color": "#FF6347"
+      },
+      {
+        "name": "Tristeza",
+        "value": 8.6,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Miedo",
+        "value": 2.7,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Neutral",
+        "value": 1.0,
+        "color": "#808080"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 0.1,
+        "color": "#FF69B4"
+      }
+    ],
+    "duration": 7.6,
+    "timestamp": "2026-01-14T08:39:50.989859"
+  },
+  {
+    "id_audio": null,
+    "features": {
+      "pitch_mean": 307.13,
+      "pitch_variation": 22.28,
+      "energy": 0.0007,
+      "voice_quality": 0.0855
+    },
+    "emotions": [
+      {
+        "name": "Miedo",
+        "value": 79.3,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Tristeza",
+        "value": 13.2,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Felicidad",
+        "value": 6.3,
+        "color": "#FFD700"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 0.8,
+        "color": "#FF69B4"
+      },
+      {
+        "name": "Neutral",
+        "value": 0.5,
+        "color": "#808080"
+      },
+      {
+        "name": "Enojo",
+        "value": 0.0,
+        "color": "#FF6347"
+      }
+    ],
+    "duration": 0.0,
+    "timestamp": "2026-01-19T17:14:14.873031"
+  },
+  {
+    "id_audio": 50,
+    "features": {
+      "pitch_mean": 292.19,
+      "pitch_variation": 45.51,
+      "energy": 0.0043,
+      "voice_quality": 0.1297
+    },
+    "emotions": [
+      {
+        "name": "Neutral",
+        "value": 46.8,
+        "color": "#808080"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 45.7,
+        "color": "#FF69B4"
+      },
+      {
+        "name": "Tristeza",
+        "value": 4.6,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Miedo",
+        "value": 2.4,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Felicidad",
+        "value": 0.3,
+        "color": "#FFD700"
+      },
+      {
+        "name": "Enojo",
+        "value": 0.2,
+        "color": "#FF6347"
+      }
+    ],
+    "duration": 4.597,
+    "timestamp": "2026-01-19T17:17:50.504779"
+  },
+  {
+    "id_audio": null,
+    "features": null,
+    "emotions": null,
+    "duration": 0.0,
+    "timestamp": "2026-01-29T03:28:34.753226"
+  },
+  {
+    "id_audio": null,
+    "features": null,
+    "emotions": null,
+    "duration": 0.0,
+    "timestamp": "2026-01-29T03:32:12.252412"
+  },
+  {
+    "id_audio": null,
+    "features": null,
+    "emotions": null,
+    "duration": 0.0,
+    "timestamp": "2026-01-29T03:34:38.873204"
+  },
+  {
+    "id_audio": null,
+    "features": {
+      "pitch_mean": 174.61,
+      "pitch_variation": 80.67,
+      "energy": 0.0267,
+      "voice_quality": 0.0542
+    },
+    "emotions": [
+      {
+        "name": "Felicidad",
+        "value": 93.7,
+        "color": "#FFD700"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 4.3,
+        "color": "#FF69B4"
+      },
+      {
+        "name": "Enojo",
+        "value": 1.9,
+        "color": "#FF6347"
+      },
+      {
+        "name": "Tristeza",
+        "value": 0.1,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Miedo",
+        "value": 0.0,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Neutral",
+        "value": 0.0,
+        "color": "#808080"
+      }
+    ],
+    "duration": 0.0,
+    "timestamp": "2026-01-29T03:53:40.486494"
+  },
+  {
+    "id_audio": 51,
+    "features": {
+      "pitch_mean": 183.8,
+      "pitch_variation": 74.36,
+      "energy": 0.0252,
+      "voice_quality": 0.0421
+    },
+    "emotions": [
+      {
+        "name": "Felicidad",
+        "value": 92.1,
+        "color": "#FFD700"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 6.7,
+        "color": "#FF69B4"
+      },
+      {
+        "name": "Enojo",
+        "value": 1.0,
+        "color": "#FF6347"
+      },
+      {
+        "name": "Tristeza",
+        "value": 0.2,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Miedo",
+        "value": 0.0,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Neutral",
+        "value": 0.0,
+        "color": "#808080"
+      }
+    ],
+    "duration": 3.982,
+    "timestamp": "2026-01-29T04:02:35.381547"
+  },
+  {
+    "id_audio": 52,
+    "features": {
+      "pitch_mean": 166.59,
+      "pitch_variation": 63.59,
+      "energy": 0.02,
+      "voice_quality": 0.049
+    },
+    "emotions": [
+      {
+        "name": "Felicidad",
+        "value": 91.8,
+        "color": "#FFD700"
+      },
+      {
+        "name": "Enojo",
+        "value": 5.6,
+        "color": "#FF6347"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 2.2,
+        "color": "#FF69B4"
+      },
+      {
+        "name": "Tristeza",
+        "value": 0.3,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Miedo",
+        "value": 0.0,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Neutral",
+        "value": 0.0,
+        "color": "#808080"
+      }
+    ],
+    "duration": 4.517,
+    "timestamp": "2026-01-29T04:07:46.685721"
+  },
+  {
+    "id_audio": 53,
+    "features": {
+      "pitch_mean": 195.68,
+      "pitch_variation": 85.03,
+      "energy": 0.0163,
+      "voice_quality": 0.0567
+    },
+    "emotions": [
+      {
+        "name": "Sorpresa",
+        "value": 42.9,
+        "color": "#FF69B4"
+      },
+      {
+        "name": "Tristeza",
+        "value": 26.3,
+        "color": "#4169E1"
+      },
+      {
+        "name": "Felicidad",
+        "value": 15.0,
+        "color": "#FFD700"
+      },
+      {
+        "name": "Enojo",
+        "value": 7.1,
+        "color": "#FF6347"
+      },
+      {
+        "name": "Neutral",
+        "value": 7.1,
+        "color": "#808080"
+      },
+      {
+        "name": "Miedo",
+        "value": 1.7,
+        "color": "#9370DB"
+      }
+    ],
+    "duration": 3.743,
+    "timestamp": "2026-01-29T04:12:02.307560"
+  },
+  {
+    "id_audio": null,
+    "features": {
+      "pitch_mean": 201.22,
+      "pitch_variation": 43.45,
+      "energy": 0.06,
+      "voice_quality": 0.083
+    },
+    "emotions": [
+      {
+        "name": "Felicidad",
+        "value": 58.2,
+        "color": "#FFD700"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 28.9,
+        "color": "#FF69B4"
+      },
+      {
+        "name": "Neutral",
+        "value": 10.8,
+        "color": "#808080"
+      },
+      {
+        "name": "Miedo",
+        "value": 1.8,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Enojo",
+        "value": 0.2,
+        "color": "#FF6347"
+      },
+      {
+        "name": "Tristeza",
+        "value": 0.1,
+        "color": "#4169E1"
+      }
+    ],
+    "duration": 0.0,
+    "timestamp": "2026-01-29T04:13:44.626202"
+  },
+  {
+    "id_audio": null,
+    "features": {
+      "pitch_mean": 175.92,
+      "pitch_variation": 77.75,
+      "energy": 0.0138,
+      "voice_quality": 0.0521
+    },
+    "emotions": [
+      {
+        "name": "Felicidad",
+        "value": 98.4,
+        "color": "#FFD700"
+      },
+      {
+        "name": "Sorpresa",
+        "value": 0.9,
+        "color": "#FF69B4"
+      },
+      {
+        "name": "Neutral",
+        "value": 0.5,
+        "color": "#808080"
+      },
+      {
+        "name": "Enojo",
+        "value": 0.2,
+        "color": "#FF6347"
+      },
+      {
+        "name": "Miedo",
+        "value": 0.0,
+        "color": "#9370DB"
+      },
+      {
+        "name": "Tristeza",
+        "value": 0.0,
+        "color": "#4169E1"
+      }
+    ],
+    "duration": 0.0,
+    "timestamp": "2026-01-29T04:53:03.163273"
+  }
+]
